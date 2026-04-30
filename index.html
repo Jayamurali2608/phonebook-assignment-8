@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Phonebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>📞 Phonebook</h2>
+
+    <div class="input-box">
+      <input type="text" id="name" placeholder="Enter Name">
+      <input type="text" id="phone" placeholder="Enter Phone Number">
+      <button onclick="addContact()">Add Contact</button>
+    </div>
+
+    <h3 id="count"></h3>
+
+    <h3>⭐ Favourite Contacts</h3>
+    <ul id="favList"></ul>
+
+    <h3>All Contacts</h3>
+    <ul id="list"></ul>
+
+    <div id="msg"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
